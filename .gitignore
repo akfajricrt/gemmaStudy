@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# Virtual environment
+venv/
+
+# Compiled Python files
+*.pyc
+*.pyo
+*.pyd
+
+gguf-py/
+edge_study_data/
+models/
+results/
+benchmark.log
+.gitignore

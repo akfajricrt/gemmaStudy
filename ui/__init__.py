@@ -1,0 +1,1 @@
+from .interface import build_gradio_app

@@ -1,0 +1,37 @@
+# ============================================================
+# EdgeStudy Assistant -- Requirements
+# ============================================================
+# Target: Python 3.10+  |  Edge devices with <= 2 GB RAM
+# Install:  pip install -r requirements.txt
+#
+# Notes:
+#   - llama-cpp-python: for Apple Metal add CMAKE_ARGS="-DGGML_METAL=on"
+#     before pip install.  For CUDA: CMAKE_ARGS="-DGGML_CUDA=on"
+#   - bitsandbytes: only needed for LoRA/QLoRA fine-tuning, not inference
+#   - piper-tts: optional; if unavailable, TTS is silently disabled
+# ============================================================
+
+
+# --- Speech-to-text (Whisper, CTranslate2 backend) ---
+faster-whisper>=1.0.0
+
+# --- Text-to-speech (lightweight ONNX neural TTS) ---
+piper-tts>=1.2.0
+
+# --- RAG: embeddings + vector store ---
+sentence-transformers>=2.6.0      # all-MiniLM-L6-v2 encoder (~90 MB)
+faiss-cpu>=1.7.4                  # approximate nearest-neighbour search
+PyPDF2>=3.0.0                     # PDF text extraction
+
+# --- Fine-tuning (LoRA / QLoRA) ---
+transformers>=4.38.0              # Hugging Face Transformers
+peft>=0.9.0                       # Parameter-Efficient Fine-Tuning (LoRA)
+bitsandbytes>=0.43.0              # 4-bit / 8-bit quantisation helpers
+datasets>=2.18.0                  # dataset loading utilities
+accelerate>=0.27.0                # training accelerator
+
+# --- Web UI ---
+gradio>=4.19.0
+
+# --- Utilities ---
+huggingface_hub>=0.21.0           # download model dari HuggingFace
