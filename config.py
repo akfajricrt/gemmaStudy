@@ -6,7 +6,8 @@ import logging
 # Configuration -- adjust paths and parameters to match your hardware
 # ---------------------------------------------------------------------------
 
-BASE_DIR = Path(os.environ.get("EDGESTUDY_DATA", "./edge_study_data"))
+# BASE_DIR = Path(os.environ.get("EDGESTUDY_DATA", "./edge_study_data"))
+BASE_DIR = Path("/home/jetson/myProject/gemmaStudy/edge_study_data")
 MODELS_DIR = BASE_DIR / "models"
 DOCS_DIR = BASE_DIR / "documents"
 INDEX_DIR = BASE_DIR / "index"

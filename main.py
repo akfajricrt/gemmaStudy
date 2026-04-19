@@ -111,7 +111,7 @@ def main():
     parser.add_argument("--epochs", type=int, default=3)
 
     # UI
-    parser.add_argument("--port", type=int, default=7860)
+    parser.add_argument("--port", type=int, default=7862)
     parser.add_argument("--share", action="store_true")
 
     args = parser.parse_args()

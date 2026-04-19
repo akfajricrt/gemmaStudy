@@ -25,7 +25,7 @@ class LLMEngine:
             model_path=str(LLM_GGUF_PATH),
             n_ctx=2048,
             n_threads=LLM_THREADS,
-            n_gpu_layers=-1,
+            n_gpu_layers=14,
             n_batch=128,
             f16_kv=True,
             verbose=False,
