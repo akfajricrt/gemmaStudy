@@ -280,15 +280,24 @@ Description=Asisten Riset Nankai-Aqua-Edge Fajeri
 After=network.target
 
 [Service]
-ExecStart=/usr/bin/python3 /home/jetson/edge_study_assistant.py
-WorkingDirectory=/home/jetson/
+# Pastikan path ke script python sudah benar
+ExecStart=/home/jetson/myProject/edgeStudy/venv/bin/python3 /home/jetson/myProject/edgeStudy/main.py
+WorkingDirectory=/home/jetson/myProject/edgeStudy/
+# Gunakan User=jetson sesuai prompt terminal kamu
 User=jetson
 Group=jetson
+
+# Pengaturan agar otomatis restart jika crash
 Restart=always
 RestartSec=5
-StandardInput=tty
-StandardOutput=inherit
-TTYPath=/dev/tty1
+
+# Environment variables untuk memastikan CUDA/GPU terdeteksi
+Environment="PYTHONPATH=/home/jetson/myProject/edgeStudy"
+Environment="CUDA_VISIBLE_DEVICES=0"
+
+# Agar output log bisa kita baca lewat journalctl
+StandardOutput=journal
+StandardError=journal
 
 [Install]
 WantedBy=multi-user.target

@@ -18,7 +18,7 @@ LLM_THREADS = 4            # CPU threads for inference
 LLM_GPU_LAYERS = 14        # set > 0 if your device has GPU support
 
 # Embedding model (downloaded automatically by sentence-transformers)
-EMBED_MODEL_ID = "/home/jetson/myProject/edgeStudy/models/all-MiniLM-L6-v2"
+EMBED_MODEL_ID = "/home/jetson/myProject/gemmaStudy/models/all-MiniLM-L6-v2"
 
 # Whisper STT settings
 WHISPER_MODEL_SIZE = "tiny"  # "tiny" (~75 MB) or "base" (~150 MB)
@@ -50,7 +50,7 @@ BM25_WEIGHT = 0.40
 # Reranker Settings (NEW)
 # ---------------------------------------------------------------------------
 RERANKER_ENABLED = True
-RERANKER_MODEL_ID = "/home/jetson/myProject/edgeStudy/models/ms-marco-MiniLM-L-6-v2"
+RERANKER_MODEL_ID = "/home/jetson/myProject/gemmaStudy/models/ms-marco-MiniLM-L-6-v2"
 # Jika belum download lokal, pakai HuggingFace path:
 # RERANKER_MODEL_ID = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 RERANKER_MIN_SCORE = 0.10  # minimum reranker score untuk diterima
